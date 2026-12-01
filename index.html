@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yujun Lee, undergraduate researcher at Sungkyunkwan University. Research interests include music information retrieval and audio-language models.">
+  <title>Yujun Lee | Research Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f5f7fb;
+      --ink: #18243b;
+      --muted: #475670;
+      --link: #2f4ca3;
+      --line: #d4dcec;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: system-ui, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    a { color: var(--link); text-underline-offset: 0.22em; }
+    a:hover { text-decoration-thickness: 0.14em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+
+    .page {
+      width: min(68rem, calc(100% - 3rem));
+      margin-inline: auto;
+      padding-block: clamp(2rem, 8vw, 6rem);
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: clamp(2rem, 7vw, 6rem);
+    }
+
+    h1, h2, h3, p { margin: 0; }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(3rem, 6.8vw, 5.6rem);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -0.045em;
+    }
+
+    .affiliation { margin-top: 1.2rem; color: var(--muted); }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 1.5rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+    }
+
+    section { padding-block: 1.45rem; border-top: 1px solid var(--line); }
+    section:last-child { border-bottom: 1px solid var(--line); }
+    h2 { font-size: 1.34rem; margin-bottom: 0.55rem; }
+    h3 { font-size: 1rem; margin-bottom: 0.15rem; }
+    section p { color: var(--muted); max-width: 62ch; }
+
+    .projects { list-style: none; padding: 0; margin: 0; }
+    .projects li + li { margin-top: 0.85rem; }
+
+    @media (max-width: 47rem) {
+      .page { grid-template-columns: 1fr; gap: 2rem; }
+    }
+
+    @media (max-width: 25rem) {
+      .page { width: calc(100% - 2rem); }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Yujun Lee</h1>
+      <p class="affiliation">Undergraduate Researcher, SLPR Lab<br>Sungkyunkwan University</p>
+      <nav aria-label="Page sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>I study how audio-language models understand music. My research interests include music information retrieval, instrument grounding, and personalized music recommendation.</p>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <p><strong>Sungkyunkwan University</strong><br>Undergraduate student, Department of Intelligent Software<br>2024&ndash;present</p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <ul class="projects">
+          <li>
+            <h3>Beyond Binary Instrument QA</h3>
+            <p>Evaluating how audio-language models ground answers about musical instruments in the audio.</p>
+          </li>
+          <li>
+            <h3>DialBGM</h3>
+            <p>Benchmarking background music recommendations for everyday multi-turn dialogues.</p>
+          </li>
+          <li>
+            <h3>Speaker Suppression</h3>
+            <p>Developing models and evaluation benchmarks for speaker suppression.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p><a href="https://github.com/leeyujun1202">GitHub · leeyujun1202</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
